@@ -1,95 +1,51 @@
 # OSI Model
 
-OSI = Open Systems Interconnection
+- What does “OSI” stand for?
+     - OSI = Open Systems Interconnection
 
-Layers of OSI Model
-### Hardware Layers or Lower Layers
+- List the 7 layers of the OSI model and what each one is responsible for.
 
+     1. Physical: Physical transmission of data over a network and connection between devices. This incudes things like cables, connectors, network interface cards (NICs), and transmission media.
 
-1. [Physical Layer](https://www.geeksforgeeks.org/physical-layer-in-osi-model/)
-     - Responsible for the physical connection between devices. 
-     - Contains information in the form of bits. 
-     - Transmitting individual bits from one node to the next. 
-     - Will get the signal received and convert it into 0s and 1s and send them to the Data Link layer. 
-          - Function: 
-               - Bit synchronization
-               - Bit rate control
-               - Physical topologies
-               - Transmission mode
+     2. Data Link: Point-to-Point connection between two directly connected nodes, error-free transmission of data frames between devices. It deals with issues such as framing, flow control, error detection, and error correction and uses the Media Access Control (MAC) addresses to identify devices on a local network.
 
+     3. Network: Handles routing and forwarding of data packets across multiple networks and is responsible for logical addressing, subnetting, routing protocols, and determining the best path for data transmission.
 
-2. [Data Link Layer](https://www.geeksforgeeks.org/data-link-layer/)
-     - node-to-node delivery of the message
-     - Data transfer is error-free from one node to another, over the physical layer.
-     - Responsibility of the DLL (also encapsulates Sender and Receiver’s MAC address in the header) to transmit it to the Host using its MAC address. 
-The Data Link Layer is divided into two sublayers:  
+     4. Transport: Transfer of data between end systems, segments the data received from the upper layers into smaller units and ensures their reliable delivery to the destination. It provides segmentation, flow control, error control, and end-to-end connection establishment and termination. Also has the Transmission Control Protocol (TCP) and User Datagram Protocol (UDP).
 
-          1. [Logical Link Control (LLC)](https://www.geeksforgeeks.org/logical-link-control-llc-protocol-data-unit/)
-          2. [Media Access Control (MAC)](https://www.geeksforgeeks.org/introduction-of-mac-address-in-computer-network/) 
-               - MAC address is obtained by placing an [ARP(Address Resolution Protocol)](https://www.geeksforgeeks.org/how-address-resolution-protocol-arp-works/)  
-     - divides into frames depending on the frame size of the NIC(Network Interface Card)
-          - Functions:
-               - Framing (Packet)
-               - Physical Addressing
-               - Error Control
-               - Flow Control
-               - Access Control
+     5. Session: Establishes, manages, and terminates communication sessions between two devices. It provides session establishment, synchronization, checkpointing, and session recovery.
 
+     6. Presentation: Translation, encryption, and compression of data to ensure its compatibility between different systems. Handles data formatting, encryption, and decryption, as well as data compression and decompression.
 
-3. [Network Layer](https://www.geeksforgeeks.org/network-layer-services-packetizing-routing-and-forwarding/)
-     -  Transmission of data from one host to the other located in different networks. 
-     - Packet routing, the shortest path to transmit the packet
-     -The sender & receiver’s IP addresses are placed in the header by the network layer
-          - Function:
-               - Routing
-               - Logical Addressing
+     7. Application: Interacts with the end user and provides network services and applications. Including protocols to enable functions such as file transfer, email communication, remote access, and web browsing.
 
+- Distinguish which layers are the “hardware layers”, and which layers are the “software layers”. What does that even mean?
+     1. Hardware layers: Physical Layer and Data Link Layer
+     2. Software Layers: Network, Transport, Session, Presentation, and the Application
 
-4. [Transport Layer](https://www.geeksforgeeks.org/transport-layer-responsibilities/)
-     - The data in the transport layer is referred to as Segments
-     - Responsible for the End to End Delivery of the complete message
-     - Acknowledgment of the successful data transmission and re-transmits the data if an error is found
-          - From Sender: Segmentation, implements Flow and Error Control, Source and destination port number in its header and forward to the network layer
-          - From Receiver: Transport layer reads the port number and forwards the data to the application, also sequence and reassemble of segmented data
-               - Function:
-                    - Segmentation and Reassembly
-                    - Service Point Addressing
+- How can the OSI model be used in troubleshooting?
+     1. One can check the physical connections and ensuring devices have power. 
+     2. Verify link status and address problems at the data link layer. 
+     3. Can look at the IP addressing and routing tables at the network layer for issues
+     4. Check the port configurations and firewall settings at the transport layer
+     5. One can Verify the application settings and test with different applications at the session, presentation, and application layers.
 
+#  Wireshark
 
-5. [Session Layer](https://www.geeksforgeeks.org/session-layer-in-osi-model/)
-     - establishing connection
-     - maintenance of session
-     - authentication and security
-          - Function:
-               - Session Establishment, maintenance and termination
-               - Synchronization
-               - Dialog Controller
+- What is Wireshark?
+     - It is a network protocol analyzer
 
+- What is a packet?
+     - It is a unit of data that is transmitted over a network which is a chunk of information that encapsulates the data being transferred along with relevant protocol headers and metadata.
 
-6. [Presentation Layer](https://www.geeksforgeeks.org/presentation-layer-in-osi-model/)
-     - Also known as the Translation layer
-     - Data from the application layer is extracted and manipulated as per the required format to transmit over the network. 
-          - Function:
-               - Translation
-               - Encryption/ Decryption
-               - Compression
+- What 3 high-level things does Wireshark accomplish? How could these be used for nefarious purposes? For benevolent purposes?
+     - Packet Capture: listens and grabs network connection traffic
+     - Filtering: Obtaining information you need to see
+     - Visualization: Visualize entire conversations and the network streams
 
+These can be used to monitor traffic coming in and out, malicious users may use it to steal or change the  data. The benevolent users may use it to see if there are any malicious content or to make further investigations to have a secure traffic.
 
-7. [Application Layer](https://www.geeksforgeeks.org/application-layer-in-osi-model/)
-     - Produce the data
-     - Also Called Desktop Layer
-          - Function
-               - Network Virtual Terminal
-               - FTAM- File transfer access and management
-               - Mail Services
-               - Directory Services
- 
-
-
-![image](https://github.com/nsiramarco/Code-Fellows-Reading-301/assets/57773017/f59d6c86-5c51-49be-acd9-4dd4b640086e)
-
-
-References
+### References
 
 [Layers of OSI Model](https://www.geeksforgeeks.org/layers-of-osi-model/)
 
