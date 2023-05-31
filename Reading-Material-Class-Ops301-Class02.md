@@ -4,7 +4,7 @@ What is a port? Describe it with an analogy that would help a family member unde
  - A port is channels where data is sent and received over a network, allowing communication between devices and the identification of specific services or applications.
 
 What does a port scanner send to a port to check the current status?
-It sends a TCP or UDP network packet to see their current status
+- It sends a TCP or UDP network packet to see their current status
 
 
 When a port scanner sends a request to connect, what are the three possible responses? Describe them.
