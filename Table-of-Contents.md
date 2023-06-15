@@ -11,3 +11,17 @@
 [Reading Ops 301 Class 5: VPN Tunnel](https://github.com/nsiramarco/Code-Fellows-Reading-301/wiki/Reading-Material-Class-Ops301-Class05)
 
 [Reading Ops 301 Class 6: Network Address Translation](https://github.com/nsiramarco/Code-Fellows-Reading-301/wiki/Reading-Material-Class-Ops301-Class06)
+
+[Reading Ops 301 Class 7: Web Server Deployment](https://github.com/nsiramarco/Code-Fellows-Reading-301/wiki/Reading-Material-Class-Ops301-Class07)
+
+[Reading Ops 301 Class 8: RADIUS Authentication](https://github.com/nsiramarco/Code-Fellows-Reading-301/wiki/Reading-Material-Class-Ops301-Class08)
+
+[Reading Ops 301 Class 9: Traffic Mirroring](https://github.com/nsiramarco/Code-Fellows-Reading-301/wiki/Reading-Material-Class-Ops301-Class09)
+
+[Reading Ops 301 Class 10: VPC](https://github.com/nsiramarco/Code-Fellows-Reading-301/wiki/Reading-Material-Class-Ops301-Class10)
+
+[Reading Ops 301 Class 11: Windows Server](https://github.com/nsiramarco/Code-Fellows-Reading-301/wiki/Reading-Material-Class-Ops301-Class11)
+
+[Reading Ops 301 Class 12: Domain Controller](https://github.com/nsiramarco/Code-Fellows-Reading-301/wiki/Reading-Material-Class-Ops301-Class12)
+
+[Reading Ops 301 Class 13: Active Directory](https://github.com/nsiramarco/Code-Fellows-Reading-301/wiki/Reading-Material-Class-Ops301-Class13)
